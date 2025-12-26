@@ -1,0 +1,5 @@
+{
+  "name": "SkillBridge AI",
+  "description": "An AI-powered career pathfinder that analyzes your resume or diagnostic inputs to identify skill gaps and generate a personalized, prioritized learning roadmap for your target role.",
+  "requestFramePermissions": []
+}
